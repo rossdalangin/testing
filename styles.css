@@ -1,0 +1,172 @@
+/*--------------------------------------------------------------
+# General Styles
+--------------------------------------------------------------*/
+body {
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    background-color: #F8F9FA; /* Softer, light grey */
+    color: #343A40; /* Darker grey for better contrast */
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/*--------------------------------------------------------------
+# Header
+--------------------------------------------------------------*/
+header {
+    background-image: linear-gradient(rgba(10, 37, 64, 0.75), rgba(10, 37, 64, 0.75)), url('https://picsum.photos/seed/tech/1200/400');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+    position: relative;
+}
+
+header h1 {
+    font-size: 3.2rem;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+header p {
+    font-size: 1.3rem;
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    background-color: #00D084;
+    color: #fff;
+    padding: 15px 35px;
+    border-radius: 50px;
+    font-weight: 600;
+    margin: 5px;
+    display: inline-block;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(0, 208, 132, 0.3);
+}
+
+.btn-primary:hover {
+    background-color: #00b873;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0, 208, 132, 0.4);
+}
+
+/*--------------------------------------------------------------
+# Sections General
+--------------------------------------------------------------*/
+section {
+    padding: 80px 20px;
+    max-width: 1200px;
+    margin: auto;
+    border-bottom: 1px solid #DEE2E6; /* Subtle separator */
+}
+
+section:last-of-type {
+    border-bottom: none;
+}
+
+h2 {
+    text-align: center;
+    color: #0A2540;
+    margin-bottom: 50px;
+    font-size: 2.5rem;
+    font-weight: 600;
+}
+
+/*--------------------------------------------------------------
+# Section Specific Backgrounds
+--------------------------------------------------------------*/
+#why-choose-us { background-color: #FFFFFF; }
+#process { background-color: #F8F9FA; }
+#services { background-color: #FFFFFF; }
+#packages { background-color: #F8F9FA; }
+#about { background-color: #FFFFFF; }
+#testimonials { background-color: #F0F4FF; } /* A soft blue for testimonials */
+#free-resource { background-color: #FFFFFF; }
+#contact { background-color: #F8F9FA; }
+
+
+/*--------------------------------------------------------------
+# Reusable Components (Cards, Grids, Tables)
+--------------------------------------------------------------*/
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.card {
+    background: #FFFFFF;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid #E9ECEF;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+.card h3 {
+    color: #0A2540;
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+/* Process & Packages Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+table th, table td {
+    padding: 20px;
+    text-align: left;
+    border-bottom: 1px solid #DEE2E6;
+}
+
+table th {
+    background-color: #0A2540;
+    color: white;
+}
+
+table td {
+    background-color: #FFFFFF;
+}
+
+/*--------------------------------------------------------------
+# Testimonials Section
+--------------------------------------------------------------*/
+.testimonial {
+    background: #FFFFFF;
+    border-radius: 15px;
+    padding: 30px;
+    text-align: center;
+    font-style: italic;
+    margin-bottom: 20px;
+    border-left: 5px solid #00D084;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.07);
+}
+
+/*--------------------------------------------------------------
+# Footer
+--------------------------------------------------------------*/
+footer {
+    background: #0A2540;
+    color: white;
+    text-align: center;
+    padding: 40px 10px;
+    font-size: 1rem;
+}
